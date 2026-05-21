@@ -1,0 +1,5 @@
+model\Livro.class
+model\Autor.class
+util\DatabaseConnection.class
+service\ViaCepService.class
+service\Endereco.class
